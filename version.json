@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 27,
-  "latestVersionName": "1.8.5",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.8.5/What-To-Study-v1.8.5.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.8.5",
+  "latestVersionCode": 28,
+  "latestVersionName": "1.8.5-b28",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.8.5-b28/What-To-Study-v1.8.5-b28.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.8.5-b28",
   "changelog": [
     "Enforce monotonic versionCode, lift greeting on scroll, static frosted header, and high-contrast ring (v1.8.5)",
     "Add ColorOS 17-style GPU collapsing header and exam pills slide-behind on Today",
