@@ -1,0 +1,13 @@
+{
+  "latestVersionCode": 8,
+  "latestVersionName": "1.7.0",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.7.0/WhatToStudy-v1.7.0.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.7.0",
+  "changelog": [
+    "Add automatic update checker via public What-to-Study-Updates repo and Liquid Glass popup (v1.7.0)",
+    "Add Currently Running live widget, clickable tick/untick checkboxes, Dark/Light/Auto glass themes, and true translucent frosted glass (v1.6.0)",
+    "Upgrade to 5 Liquid Glass home-screen widgets with Mark Done and deep-link actions (v1.5.0)",
+    "Wire HTML notifications to native Android bridge with direct-link actions (v1.4.0)",
+    "Enforce reusable keystore signing and fail build when secrets are missing"
+  ]
+}
