@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 28,
-  "latestVersionName": "1.8.5-b28",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.8.5-b28/What-To-Study-v1.8.5-b28.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.8.5-b28",
+  "latestVersionCode": 33,
+  "latestVersionName": "1.8.9",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.8.9/What-To-Study-v1.8.9.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.8.9",
   "changelog": [
-    "Enforce monotonic versionCode, lift greeting on scroll, static frosted header, and high-contrast ring (v1.8.5)",
-    "Add ColorOS 17-style GPU collapsing header and exam pills slide-behind on Today",
-    "Remove stuck scroll-blur and backdrop-filter layers from Settings panes",
-    "Fullscreen parity, Settings scroll/back fix, GPU-only pills, animated ring, and translate3d chapter drag (v1.8.3)",
-    "Rollback to v1.8.2 (revert 4194957 and f1d9eec)"
+    "Hide Home status blur at rest and upgrade widgets to ColorOS frosted responsive style (v1.8.9)",
+    "Unpin Home top bar and blend thin fixed status-bar blur across Home and Settings (v1.8.8)",
+    "Add progressive gradient glass blur on Home and Settings and tighten Settings top gap (v1.8.7)",
+    "Restore single-row frosted home bar, add Settings sticky blur strips and Open GitHub button (v1.8.6)",
+    "Enforce monotonic versionCode, lift greeting on scroll, static frosted header, and high-contrast ring (v1.8.5)"
   ]
 }
