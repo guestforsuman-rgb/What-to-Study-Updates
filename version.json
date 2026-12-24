@@ -4,10 +4,10 @@
   "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.8.2/What-To-Study-v1.8.2.apk",
   "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.8.2",
   "changelog": [
+    "Rollback to v1.8.2 (revert 4194957 and f1d9eec)",
+    "Fix fixed nav bar trap in header and truncated Settings sidebar (v1.8.4)",
+    "Scroll-aware header, animated ring, chapter drag-and-drop, and Settings fixes (v1.8.3)",
     "Rename release APK asset, fix Publish Update dispatch, and add movable FPS/Hz overlay pill (v1.8.2)",
-    "Ensure public Check for Updates card and exact messages in Settings About (v1.8.1)",
-    "Remove OneSignal UI, add Setup Guide, Labs Start-Now Shift, private-first release gate, and owner Release Panel (v1.8.0)",
-    "Add automatic update checker via public What-to-Study-Updates repo and Liquid Glass popup (v1.7.0)",
-    "Add Currently Running live widget, clickable tick/untick checkboxes, Dark/Light/Auto glass themes, and true translucent frosted glass (v1.6.0)"
+    "Ensure public Check for Updates card and exact messages in Settings About (v1.8.1)"
   ]
 }
