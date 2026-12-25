@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 42,
-  "latestVersionName": "1.9.4-b42",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.9.4-b42/What-To-Study-v1.9.4-b42.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.9.4-b42",
+  "latestVersionCode": 44,
+  "latestVersionName": "1.9.5-b44",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.9.5-b44/What-To-Study-v1.9.5-b44.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.9.5-b44",
   "changelog": [
+    "v1.9.5 (40): 12-col Home Edit Mode, Notes fixes + Undo/dark mode, Calendar & Tasks widget, battery-safe permissions",
     "v1.9.4 (39): Chapters 3-col grid & drag fix, sync PDF/Lab hydration, butter-smooth splash",
     "v1.9.3 (38): smooth theme-matched motion splash screen, SplashScreen API, zero flash handshake",
     "v1.9.2 (37): fix native local PDFs, pill truncation, Show-in filter, light-mode popups, remove setup guide",
-    "v1.9.1 (36): Start from Now Lab toggle + placement + proportional today-only shift, clean URL-free native notifications with up to 3 action buttons",
-    "v1.9.0 (35): offline exact AlarmClock notifications, permission health prompt, colorful widget links, live NOW bar, Start Now, Subject menu & Home tile drag"
+    "v1.9.1 (36): Start from Now Lab toggle + placement + proportional today-only shift, clean URL-free native notifications with up to 3 action buttons"
   ]
 }
