@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 50,
-  "latestVersionName": "1.9.8-b50",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.9.8-b50/What-To-Study-v1.9.8-b50.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.9.8-b50",
+  "latestVersionCode": 51,
+  "latestVersionName": "1.9.8-b51",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.9.8-b51/What-To-Study-v1.9.8-b51.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.9.8-b51",
   "changelog": [
     "v1.9.8 (43): Solid opaque full-screen Note Editor on body host, Save/Done/Back & Delete/Undo fixes, Light/Dark contrast",
     "v1.9.7 (42): 4-sided schedule cards, 32px circular inline icon links, phone header polish, clock peek, and no Edit Mode jiggle",
