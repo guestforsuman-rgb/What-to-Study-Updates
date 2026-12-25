@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 37,
-  "latestVersionName": "1.9.1-b37",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.9.1-b37/What-To-Study-v1.9.1-b37.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.9.1-b37",
+  "latestVersionCode": 38,
+  "latestVersionName": "1.9.1-b38",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.9.1-b38/What-To-Study-v1.9.1-b38.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.9.1-b38",
   "changelog": [
     "v1.9.1 (36): Start from Now Lab toggle + placement + proportional today-only shift, clean URL-free native notifications with up to 3 action buttons",
     "v1.9.0 (35): offline exact AlarmClock notifications, permission health prompt, colorful widget links, live NOW bar, Start Now, Subject menu & Home tile drag",
