@@ -49,16 +49,28 @@ Most students don't lack motivation—they lose hours every week to **decision f
 ---
 
 ## 📸 Screenshots
+## 📸 Screenshots
 
-| Home Dashboard | Liquid-Glass Widgets |
+| Home Dashboard | Focus / Fullscreen Mode |
 | :---: | :---: |
-| ![Home Dashboard](screenshots/home.jpg) | ![Home-Screen Widgets](screenshots/widgets.jpg) |
+| ![Home Dashboard](screenshots/home.jpg) | ![Focus Mode](screenshots/focus.jpg) |
 
-| Settings & Customization | Offline Notifications |
+| Chapters & Syllabus | Spaced Revision |
 | :---: | :---: |
-| ![Settings](screenshots/settings.jpg) | ![Offline Notifications](screenshots/notifications.jpg) |
+| ![Chapters & Syllabus](screenshots/chapters.jpg) | ![Spaced Revision](screenshots/revision.jpg) |
 
----
+| Study Reports & Analytics | Mock Tests Tracker |
+| :---: | :---: |
+| ![Study Reports](screenshots/report.jpg) | ![Mock Tests](screenshots/tests.jpg) |
+
+| Liquid-Glass Widgets | Offline Notifications |
+| :---: | :---: |
+| ![Home-Screen Widgets](screenshots/widgets.jpg) | ![Offline Notifications](screenshots/notifications.jpg) |
+
+| Settings & Wallpapers | Dark Mode / Themes |
+| :---: | :---: |
+| ![Settings & Wallpapers](screenshots/settings.jpg) | ![Dark Mode](screenshots/dark-mode.jpg) |
+
 
 ## 📲 How to Install
 
