@@ -32,6 +32,13 @@ Most students don't lack motivation—they lose hours every week to **decision f
 
 ---
 
+## 🎬 App Demo Video
+
+<!-- Replace the line below with your GitHub-uploaded MP4 link (instructions below) -->
+https://github.com/user-attachments/assets/PASTE-YOUR-VIDEO-ID-HERE
+
+---
+
 ## ✨ Key Features
 
 - **No-Guesswork Daily Schedule:** See your current study session, countdown to the next block, and daily completion progress at a glance. Started late? Turn on **"Start from Now"** (*Settings → Lab*) to automatically adjust today's remaining schedule without messing up your master timetable.
@@ -48,7 +55,6 @@ Most students don't lack motivation—they lose hours every week to **decision f
 
 ---
 
-## 📸 Screenshots
 ## 📸 Screenshots
 
 | Home Dashboard | Focus / Fullscreen Mode |
@@ -71,6 +77,7 @@ Most students don't lack motivation—they lose hours every week to **decision f
 | :---: | :---: |
 | ![Settings & Wallpapers](screenshots/settings.jpg) | ![Dark Mode](screenshots/dark-mode.jpg) |
 
+---
 
 ## 📲 How to Install
 
