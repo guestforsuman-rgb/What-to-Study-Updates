@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 63,
-  "latestVersionName": "2.5.0-b63",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v2.5.0-b63/What-To-Study-v2.5.0-b63.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v2.5.0-b63",
+  "latestVersionCode": 76,
+  "latestVersionName": "3.5.0-b76",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.5.0-b76/What-To-Study-v3.5.0-b76.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.5.0-b76",
   "changelog": [
-    "v2.5.0 (51): 6-stage Avatar/Pandora Living World with alpha-matted sprites, small-to-fullscreen scaling, 32-slice rooted bend physics, pooled Woodsprites, and top-left subject pills",
-    "v2.4.0 (50): Clean schedule cards without extra link buttons + zero-flash grounded Living World with spring canopy, smoothstep 1000+ levels, distinct health states, and pooled FX",
-    "v2.3.0 (49): Real game-art Living Banyan World with transparent sprites, live FX overlay, vitality filters, and real-art widget sync",
-    "v2.2.1 (48): Fix phone safe-area & clock pill overlaps, balance 2-col phone schedule cards with icon-free time pills, and compact Calendar widget with smart task ordering",
-    "v2.2.0 (47): Genshin-inspired Living World with continuous micro-growth, 6 selectable species, instant fullscreen launch, camera pull-back, and preview slider"
+    "v3.5.0 (63): 252-branch/414-puff/60-flower instanced trees, 15 species (Gulmohar/Jacaranda/Maple/Rainbow + lush Coconut), spacious valley + analytics sheet, sculpted 3D Koi, natural shoreline & meadow shrubs",
+    "v3.4.0 (62): Giant 4-tier interleaved trees, Combined 3D Sanctuary Grove, 11 species (4 Alien), seamless non-black joints, and scenic crescent lake with jumping 3D fish",
+    "v3.3.0 (61): Fix X-ray trunk winding & joints, add 8 procedural 3D tree species (incl. 4-level Grand with flowers), vibrant saturated colors, and glitch-free stylized 3D pond",
+    "v3.2.0 (60): Recursive 3-tier branching, per-subject Tree Style Selector (Twisted Bonsai/Classic/Sakura), upward sky camera, distant flying birds, and physical-only tap shake",
+    "v3.1.0 (59): Clean smooth 3D cartoon style with velvety canopy, broad-blade grass patches, distant varied clouds, sunbeams, and butter-smooth growth lerp"
   ]
 }
