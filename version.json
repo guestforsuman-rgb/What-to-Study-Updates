@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 57,
-  "latestVersionName": "2.2.1-b57",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v2.2.1-b57/What-To-Study-v2.2.1-b57.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v2.2.1-b57",
+  "latestVersionCode": 58,
+  "latestVersionName": "2.2.1-b58",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v2.2.1-b58/What-To-Study-v2.2.1-b58.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v2.2.1-b58",
   "changelog": [
     "v2.2.1 (48): Fix phone safe-area & clock pill overlaps, balance 2-col phone schedule cards with icon-free time pills, and compact Calendar widget with smart task ordering",
     "v2.2.0 (47): Genshin-inspired Living World with continuous micro-growth, 6 selectable species, instant fullscreen launch, camera pull-back, and preview slider",
