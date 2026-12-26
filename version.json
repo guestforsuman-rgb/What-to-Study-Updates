@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 51,
-  "latestVersionName": "1.9.8-b51",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v1.9.8-b51/What-To-Study-v1.9.8-b51.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v1.9.8-b51",
+  "latestVersionCode": 57,
+  "latestVersionName": "2.2.1-b57",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v2.2.1-b57/What-To-Study-v2.2.1-b57.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v2.2.1-b57",
   "changelog": [
-    "v1.9.8 (43): Solid opaque full-screen Note Editor on body host, Save/Done/Back & Delete/Undo fixes, Light/Dark contrast",
-    "v1.9.7 (42): 4-sided schedule cards, 32px circular inline icon links, phone header polish, clock peek, and no Edit Mode jiggle",
-    "v1.9.6 (41): Edit Mode natural height + Auto-Fill Space, full-bleed Settings blur, clock/exam defaults, and phone UI optimization",
-    "v1.9.5 (40): 12-col Home Edit Mode, Notes fixes + Undo/dark mode, Calendar & Tasks widget, battery-safe permissions",
-    "v1.9.4 (39): Chapters 3-col grid & drag fix, sync PDF/Lab hydration, butter-smooth splash"
+    "v2.2.1 (48): Fix phone safe-area & clock pill overlaps, balance 2-col phone schedule cards with icon-free time pills, and compact Calendar widget with smart task ordering",
+    "v2.2.0 (47): Genshin-inspired Living World with continuous micro-growth, 6 selectable species, instant fullscreen launch, camera pull-back, and preview slider",
+    "v2.1.0 (46): Responsive SizeF widgets, Calendar pinned+scrollable ListView, Currently Running quick-links, Weekly Timetable widget, and offline Living Tree widget with cycling",
+    "v2.0.0 (45): Game-quality Living Banyan Tree, 1-tap Home shortcut, accountability shedding/wilting/revival, white status bar, and Living Tree widget",
+    "v1.9.9 (44): Living Banyan Tree & Dynamic Consistency Environment in Report -> Living Progress"
   ]
 }
