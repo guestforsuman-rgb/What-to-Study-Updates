@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 80,
-  "latestVersionName": "3.8.0-b80",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.8.0-b80/What-To-Study-v3.8.0-b80.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.8.0-b80",
+  "latestVersionCode": 82,
+  "latestVersionName": "3.9.0-b82",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.9.0-b82/What-To-Study-v3.9.0-b82.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.9.0-b82",
   "changelog": [
+    "v3.9.0 (67): Unified BitChord-style single-column Settings, clean up duplicates/waste, persist Week table schedule mode",
     "v3.8.0 (66): Fix 3D HUD & drawer, polish Boy/energy root & Combined species, native icon-grid Open With picker",
     "v3.7.0 (65): Force system default notif channel, Combined Mega-Tree + All Grove, Avatar Willow wind/pulse shader, 3.5x pond + Reading Boy + energy roots, sculpted butterflies, frosted-glass XP report, centered Start Now + opaque modal, seamless Settings header, and widget bullets/times/NEXT UP ticks",
     "v3.6.0 (64): Fix 3D frustum/camera/hills/labels, Avatar Biolume Willow, 2.2x pond + butterflies, Phone/Tablet 3D & Settings UI, widget-style Week table, Smart Start Now, Calendar+Full Schedule 4x2 widget, Open With app picker, and system default notif sound",
-    "v3.5.0 (63): 252-branch/414-puff/60-flower instanced trees, 15 species (Gulmohar/Jacaranda/Maple/Rainbow + lush Coconut), spacious valley + analytics sheet, sculpted 3D Koi, natural shoreline & meadow shrubs",
-    "v3.4.0 (62): Giant 4-tier interleaved trees, Combined 3D Sanctuary Grove, 11 species (4 Alien), seamless non-black joints, and scenic crescent lake with jumping 3D fish"
+    "v3.5.0 (63): 252-branch/414-puff/60-flower instanced trees, 15 species (Gulmohar/Jacaranda/Maple/Rainbow + lush Coconut), spacious valley + analytics sheet, sculpted 3D Koi, natural shoreline & meadow shrubs"
   ]
 }
