@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 104,
-  "latestVersionName": "3.24.0-b104",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.24.0-b104/What-To-Study-v3.24.0-b104.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.24.0-b104",
+  "latestVersionCode": 103,
+  "latestVersionName": "3.24.0-b103",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.24.0-b103/What-To-Study-v3.24.0-b103.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.24.0-b103",
   "changelog": [
     "v3.24.0 (83): Fix symmetric Settings padding, page width modes, frosted status scrim, custom-wp left rail, Simple Dark/Light, Focus Mode button, hero contrast & UI polish",
     "v3.23.0 (82): Replace launcher icon with folded W vector and add Telegram-style splash AVD animation",
