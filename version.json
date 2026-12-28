@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 98,
-  "latestVersionName": "3.20.0-b98",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.20.0-b98/What-To-Study-v3.20.0-b98.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.20.0-b98",
+  "latestVersionCode": 104,
+  "latestVersionName": "3.24.0-b104",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.24.0-b104/What-To-Study-v3.24.0-b104.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.24.0-b104",
   "changelog": [
-    "v3.20.0 (79): Reset Settings to plain native document scroll and fix Simple Mode status bar icons",
-    "v3.19.0 (78): fix #pg-set scroll, lazy 3D & instant tabs, 56px bar + seamless 74px rail, status bar contrast & Simple Mode header",
-    "v3.18.0 (77): isolate #pg-set scroll, 52px nav, zero-flash wp tone, dark profile sheet, smooth 3D mountains, deep carved gaddah pond, clean energy beam",
-    "v3.17.0 (76): Fix Settings scroll/header/#edge-blur-top/60px bottom nav conflicts + 3D carved terrain, sculpted peaks, outflow stream & riverbank flora",
-    "v3.16.0 (75): Restore Settings vertical scroll, seamless transparent header with crisp dark-mode title, and balanced 60px bottom nav bar"
+    "v3.24.0 (83): Fix symmetric Settings padding, page width modes, frosted status scrim, custom-wp left rail, Simple Dark/Light, Focus Mode button, hero contrast & UI polish",
+    "v3.23.0 (82): Replace launcher icon with folded W vector and add Telegram-style splash AVD animation",
+    "v3.22.0 (81): Continuous smooth mountain range, unobstructed waterfall gorge, full boy hair, rounded seated anatomy & zero-clip energy beam",
+    "v3.21.0 (80): Fix conditional left rail surface, bar styles, page width margins, global font scale, hero contrast, Settings hub scroll reset, full-bleed wallpaper & FPS/FAB overlap",
+    "v3.20.0 (79): Reset Settings to plain native document scroll and fix Simple Mode status bar icons"
   ]
 }
