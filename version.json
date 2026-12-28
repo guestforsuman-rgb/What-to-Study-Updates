@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 103,
-  "latestVersionName": "3.24.0-b103",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.24.0-b103/What-To-Study-v3.24.0-b103.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.24.0-b103",
+  "latestVersionCode": 110,
+  "latestVersionName": "3.27.1-b110",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.27.1-b110/What-To-Study-v3.27.1-b110.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.27.1-b110",
   "changelog": [
-    "v3.24.0 (83): Fix symmetric Settings padding, page width modes, frosted status scrim, custom-wp left rail, Simple Dark/Light, Focus Mode button, hero contrast & UI polish",
-    "v3.23.0 (82): Replace launcher icon with folded W vector and add Telegram-style splash AVD animation",
-    "v3.22.0 (81): Continuous smooth mountain range, unobstructed waterfall gorge, full boy hair, rounded seated anatomy & zero-clip energy beam",
-    "v3.21.0 (80): Fix conditional left rail surface, bar styles, page width margins, global font scale, hero contrast, Settings hub scroll reset, full-bleed wallpaper & FPS/FAB overlap",
-    "v3.20.0 (79): Reset Settings to plain native document scroll and fix Simple Mode status bar icons"
+    "fix(ui): responsive greeting pill sizing and dedicated motivation quote strip (v3.27.1)",
+    "v3.27.0 (86): Redesign Running Now widget with background progress fill, Day Tasks ring, and smart NEXT UP",
+    "v3.27.0 (86): Blend waterfall crest notch seamlessly & scale monumental heavy-branched Combined tree",
+    "v3.26.0 (85): Separate true immersive fullscreen [ ] from Focus Clock overlay",
+    "v3.25.0 (84): Balance left mountain range, natural waterfall crest & unblocked plunge pool, calm reflective lakeMat"
   ]
 }
