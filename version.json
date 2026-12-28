@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 88,
-  "latestVersionName": "3.12.0-b88",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.12.0-b88/What-To-Study-v3.12.0-b88.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.12.0-b88",
+  "latestVersionCode": 94,
+  "latestVersionName": "3.17.0-b94",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.17.0-b94/What-To-Study-v3.17.0-b94.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.17.0-b94",
   "changelog": [
-    "v3.12.0 (71): Full-width Settings, top Profile row, auto wallpaper contrast & solid white widgets",
-    "v3.11.1 (70): Polish 3D desert sand tint, runestone clearance, fox aura, koi bounds & aurora framing",
-    "v3.11.0 (69): Open With fix, Start from Now, notifs, exam popup, back nav & 3D desert-to-garden upgrades",
-    "v3.10.0 (68): Two-step single-column Profile sheet & Settings refactor, 3D Living World joints/boy/pink energy orbs/willow/butterflies/label collision fixes",
-    "v3.9.0 (67): Unified BitChord-style single-column Settings, clean up duplicates/waste, persist Week table schedule mode"
+    "v3.17.0 (76): Fix Settings scroll/header/#edge-blur-top/60px bottom nav conflicts + 3D carved terrain, sculpted peaks, outflow stream & riverbank flora",
+    "v3.16.0 (75): Restore Settings vertical scroll, seamless transparent header with crisp dark-mode title, and balanced 60px bottom nav bar",
+    "v3.15.0 (74): Short 1-2 word widget labels, Running Now live progress/time-left + 3 Next Up, and new Study Links widget",
+    "v3.14.0 (73): Zero bounce/overscroll, 30% thinner nav bars, distinct Static/Dynamic/Liquid Glass, dark-wallpaper inner contrast & sharp masked Settings header",
+    "v3.13.0 (72): 3D Living World upgrades \u2014 mobile HUD, Willow default + cloud sync, canopy/joint polish, pond-facing boy, multi-tone alien tendrils, depth pond & mountain waterfall river"
   ]
 }
