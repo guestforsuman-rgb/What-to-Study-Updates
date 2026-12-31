@@ -1,13 +1,13 @@
 {
-  "latestVersionCode": 110,
-  "latestVersionName": "3.27.1-b110",
-  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.27.1-b110/What-To-Study-v3.27.1-b110.apk",
-  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.27.1-b110",
+  "latestVersionCode": 115,
+  "latestVersionName": "3.27.4-b115",
+  "apkUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/download/v3.27.4-b115/What-To-Study-v3.27.4-b115.apk",
+  "releasePageUrl": "https://github.com/guestforsuman-rgb/What-to-Study-Updates/releases/tag/v3.27.4-b115",
   "changelog": [
-    "fix(ui): responsive greeting pill sizing and dedicated motivation quote strip (v3.27.1)",
-    "v3.27.0 (86): Redesign Running Now widget with background progress fill, Day Tasks ring, and smart NEXT UP",
-    "v3.27.0 (86): Blend waterfall crest notch seamlessly & scale monumental heavy-branched Combined tree",
-    "v3.26.0 (85): Separate true immersive fullscreen [ ] from Focus Clock overlay",
-    "v3.25.0 (84): Balance left mountain range, natural waterfall crest & unblocked plunge pool, calm reflective lakeMat"
+    "feat(notif,ui): put Mark as Read first and redesign Daily Motivation card (v3.27.4)",
+    "fix(widget): qualify WeeklyTimetableRemoteViewsService.Companion.LocalDayInfo (CI #111)",
+    "v3.27.3 (89): Fix hero banner white date, untangle Fullscreen/Focus/Mini Capsule, sync readNotifKeys",
+    "fix(widgets,notif): fix Week Table day/refresh, Schedule ordering, AlarmManager ticks, and Mark as Read (v3.27.2)",
+    "fix(ui): responsive greeting pill sizing and dedicated motivation quote strip (v3.27.1)"
   ]
 }
